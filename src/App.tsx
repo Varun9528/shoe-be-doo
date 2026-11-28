@@ -130,6 +130,12 @@ export function App() {
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
+  useEffect(() => {
+    document.title = isSocialRoute
+      ? 'SHOE BE DOO | Official Social Hub & Sneaker World'
+      : 'SHOE BE DOO | Premium Sneaker Showroom';
+  }, [isSocialRoute]);
+
   const navigateToSocial = () => {
     setActiveSneaker(null);
     if (!isSocialPath(window.location.pathname)) {

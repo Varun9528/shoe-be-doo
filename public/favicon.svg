@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#09090B" />
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2" />
+  <rect x="12" y="8" width="40" height="1" fill="#C9B38C" fill-opacity="0.7" />
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="20" letter-spacing="-0.5">SBD</text>
+</svg>
