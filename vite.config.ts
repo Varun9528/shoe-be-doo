@@ -30,9 +30,9 @@ function socialPrerenderPlugin(): Plugin {
       if (!fs.existsSync(indexHtmlPath)) return;
 
       const rootHtml = fs.readFileSync(indexHtmlPath, 'utf8');
-      const socialTitle = 'SHOE BE DOO | Official Social Hub & Sneaker World';
+      const socialTitle = 'SHOE BE DOO | Official Social Hub';
       const socialDescription =
-        'Step into your style. Follow SHOE BE DOO official social channels for sneaker drops, lookbooks, unboxings, and showroom updates.';
+        'Connect with SHOE BE DOO. Explore our sneaker collection, follow our social channels and discover your style.';
       const socialUrl = 'https://shoe-be-doo.vercel.app/social';
 
       let socialHtml = rootHtml.replace(

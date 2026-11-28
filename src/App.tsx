@@ -132,7 +132,7 @@ export function App() {
 
   useEffect(() => {
     document.title = isSocialRoute
-      ? 'SHOE BE DOO | Official Social Hub & Sneaker World'
+      ? 'SHOE BE DOO | Official Social Hub'
       : 'SHOE BE DOO | Premium Sneaker Showroom';
   }, [isSocialRoute]);
 
