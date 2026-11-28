@@ -34,6 +34,7 @@ function socialPrerenderPlugin(): Plugin {
       const socialDescription =
         'Connect with SHOE BE DOO. Explore our sneaker collection, follow our social channels and discover your style.';
       const socialUrl = 'https://shoe-be-doo.vercel.app/social';
+      const socialImageUrl = 'https://shoe-be-doo.vercel.app/social-preview.jpg';
 
       let socialHtml = rootHtml.replace(
         /<title>[\s\S]*?<\/title>/i,
@@ -49,6 +50,8 @@ function socialPrerenderPlugin(): Plugin {
       socialHtml = replaceMetaByAttr(socialHtml, 'property', 'og:title', socialTitle);
       socialHtml = replaceMetaByAttr(socialHtml, 'property', 'og:description', socialDescription);
       socialHtml = replaceMetaByAttr(socialHtml, 'property', 'og:url', socialUrl);
+      socialHtml = replaceMetaByAttr(socialHtml, 'property', 'og:image', socialImageUrl);
+      socialHtml = replaceMetaByAttr(socialHtml, 'property', 'og:image:secure_url', socialImageUrl);
       socialHtml = replaceMetaByAttr(socialHtml, 'name', 'twitter:title', socialTitle);
       socialHtml = replaceMetaByAttr(
         socialHtml,
@@ -56,6 +59,7 @@ function socialPrerenderPlugin(): Plugin {
         'twitter:description',
         socialDescription
       );
+      socialHtml = replaceMetaByAttr(socialHtml, 'name', 'twitter:image', socialImageUrl);
 
       // Emit dist/social.html so Vercel cleanUrls serves /social directly with HTTP 200 and route-specific meta tags
       fs.writeFileSync(path.join(distDir, 'social.html'), socialHtml, 'utf8');

@@ -3,7 +3,7 @@
   "trailingSlash": false,
   "headers": [
     {
-      "source": "/og-image.(jpg|webp)",
+      "source": "/(og-image|social-preview).(jpg|webp)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" },
         { "key": "X-Robots-Tag", "value": "all" }
@@ -30,7 +30,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/|images/|og-image\\.jpg|og-image\\.webp|favicon\\.svg|robots\\.txt|social$).*)",
+      "source": "/((?!assets/|images/|og-image\\.jpg|og-image\\.webp|social-preview\\.jpg|favicon\\.svg|robots\\.txt|social$).*)",
       "destination": "/index.html"
     }
   ]
